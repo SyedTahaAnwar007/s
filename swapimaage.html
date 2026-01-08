@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> swaping image 
+
+    </title>
+    <script>
+
+        function swapImages(){
+            t=i1.src
+            i1.src=i2.src;
+            i2.src=t;
+        }
+    </script>
+</head>
+<body>
+    <center>
+
+
+ <img  src="images/i1.jfif" width="150px" height="150px"id="i1" name>
+ <img  src="images/i2.jfif" width="150px" height="150px" id="i2" name="i2">
+<br>
+<input type="button" value="Swap Images" onclick="swapImages()">
+
+</center>
+</body>
+
+</html>
